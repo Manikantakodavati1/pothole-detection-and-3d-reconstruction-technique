@@ -1,0 +1,9 @@
+
+ultralytics
+opencv-python
+matplotlib
+plotly
+torch
+torchvision
+timm
+transformers
